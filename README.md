@@ -14,8 +14,6 @@ AgroNova is an AI-powered farming assistant developed using Python, Streamlit an
 
 \<p align="center">   🌱 Crop Intelligence · 💧 Water Conservation · 🧪 Soil Management · 🐛 Pest Awareness · 🌦️ Climate Resilience \</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python\&logoColor=white)" alt="Python">   \<img src="[https://img.shields.io/badge/Streamlit-Web_App-FF4B4B?logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-Web_App-FF4B4B?logo=streamlit\&logoColor=white)" alt="Streamlit">   \<img src="[https://img.shields.io/badge/Google_Gemini-Generative_AI-4285F4?logo=google&logoColor=white](https://img.shields.io/badge/Google_Gemini-Generative_AI-4285F4?logo=google\&logoColor=white)" alt="Gemini">   \<img src="[https://img.shields.io/badge/Assessment-FA--2-2E8B57](https://img.shields.io/badge/Assessment-FA--2-2E8B57)" alt="FA-2">   \<img src="[https://img.shields.io/badge/Focus-Sustainable_Agriculture-52796F](https://img.shields.io/badge/Focus-Sustainable_Agriculture-52796F)" alt="Sustainable Agriculture"> \</p>
-
 ---
 
 ## 🌍 1. Project Overview
