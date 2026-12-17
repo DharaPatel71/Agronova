@@ -31,7 +31,7 @@ The main goal is to make agricultural information easier to understand and more 
 
 **Try AgroNova:** Access the live application using the link below.
 
-🔗 **Live Streamlit App:** [(https://agronovaapppy-x9z8pmilcuaslcm4eirgxf.streamlit.app/)]]
+🔗 **Live Streamlit App:** [Open AgroNova](https://agronovaapppy-x9z8pmilcuaslcm4eirgxf.streamlit.app/)
 Explore AgroNova's AI-powered farming assistance and personalised agricultural recommendations.
 
 ---
@@ -39,8 +39,7 @@ Explore AgroNova's AI-powered farming assistance and personalised agricultural r
 
 Watch the screen recording to explore AgroNova's features, interface and working process.
 
-📹 **Canva Screen Recording:** [Watch the Project Demonstration]((https://canva.link/yeyzh61b01swn73))
-
+📹 **Canva Screen Recording:** [Watch the Project Demonstration](https://canva.link/yeyzh61b01snw73)
 The recording demonstrates the application's workflow, Gemini integration and key features.
 
 
