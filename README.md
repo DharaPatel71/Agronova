@@ -35,8 +35,16 @@ The main goal is to make agricultural information easier to understand and more 
 Explore AgroNova's AI-powered farming assistance and personalised agricultural recommendations.
 
 ---
+## 🎥 3. Project Demonstration & Screen Recording
 
-## ✨ 3. Core Features
+Watch the screen recording to explore AgroNova's features, interface and working process.
+
+📹 **Canva Screen Recording:** [Watch the Project Demonstration](PASTE_YOUR_CANVA_LINK_HERE)
+
+The recording demonstrates the application's workflow, Gemini integration and key features.
+
+
+## ✨ 4. Core Features
 
 | Feature | Description |
 |---|---|
@@ -55,7 +63,7 @@ Explore AgroNova's AI-powered farming assistance and personalised agricultural r
 | 🧪 Validation Lab | Tests AI responses across different regions and farming situations. |
 | 📊 Usage Analytics | Tracks application usage, response performance and feedback. |
 
-## 🔄 4. Application Workflow
+## 🔄 5. Application Workflow
 
 AgroNova follows a step-by-step process to convert farmer information into useful agricultural recommendations.
 
@@ -81,7 +89,7 @@ AgroNova follows a step-by-step process to convert farmer information into usefu
 - ⚠️ Specific farming problems.
 - 🌐 Preferred response language.
 
-## 🧠 5. Gemini API Integration and Prompt Engineering
+## 🧠 6. Gemini API Integration and Prompt Engineering
 
 AgroNova uses Google's Gemini API to generate agricultural recommendations.
 
@@ -116,7 +124,7 @@ The application uses:
 
 These techniques help make AI responses more organised, understandable and relevant to the farmer.
 
-## 🧪 6. Testing and Model Validation
+## 🧪 7. Testing and Model Validation
 
 AgroNova includes a dedicated **Validation Lab** to test the quality and usefulness of AI-generated recommendations.
 
@@ -155,7 +163,7 @@ Each response is evaluated using five questions:
 
 **⚠️ Limitation:** Automated checks can identify possible issues but cannot guarantee that every recommendation is factually correct. Important farming decisions should be verified using reliable agricultural sources.
 
-## ⭐ 7. User Feedback and Application Monitoring
+## ⭐ 8. User Feedback and Application Monitoring
 
 AgroNova includes feedback and monitoring features to understand how the application performs and where improvements are needed.
 
@@ -190,7 +198,7 @@ It also allows users to export recorded information in CSV format.
 
 **⚠️ Storage Limitation:** Application data is stored locally. Files on Streamlit Cloud may reset after application restarts, so permanent data storage would require an external database.
 
-## 🛡️ 8. Responsible AI and Limitations
+## 🛡️ 9. Responsible AI and Limitations
 
 AgroNova is designed to support farmers in making decisions. It is not intended to replace agricultural experts.
 
@@ -207,7 +215,7 @@ The application follows responsible AI practices by:
 
 **⚠️ Important:** AgroNova cannot physically inspect crops, test soil or independently verify live weather conditions. Farmers should confirm important recommendations with qualified agricultural professionals.
 
-## 🌱 9. Sustainable Development Goals
+## 🌱 10. Sustainable Development Goals
 
 AgroNova contributes to two United Nations Sustainable Development Goals.
 
@@ -219,7 +227,7 @@ The application supports better agricultural decisions through crop selection, s
 
 It encourages water conservation, sustainable farming methods, rainfall preparedness and climate-resilient agricultural practices.
 
-## 🌏 10. Regional and Global Relevance
+## 🌏 11. Regional and Global Relevance
 
 ### 🇮🇳 India
 
@@ -235,7 +243,7 @@ Testing scenarios include soil preparation, fertiliser planning, spring planting
 
 These regional tests help demonstrate how AI recommendations can change according to different geographical and farming conditions.
 
-## 🛠️ 11. Technologies Used
+## 🛠️ 12. Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -249,7 +257,7 @@ These regional tests help demonstrate how AI recommendations can change accordin
 | 💻 GitHub | Managing and maintaining source code. |
 | ☁️ Streamlit Cloud | Hosting and deploying the application. |
 
-## 📂 12. Project Folder Structure
+## 📂 13. Project Folder Structure
 
 ```text
 AgroNova/
@@ -269,7 +277,7 @@ AgroNova/
 - **.gitignore:** Specifies files excluded from GitHub.
 - **secrets.toml:** Stores private Gemini API credentials.
 
-## 📸 13. Application Demonstration
+## 📸 14. Application Demonstration
 
 The application can be demonstrated through screenshots showing:
 
@@ -283,7 +291,7 @@ The application can be demonstrated through screenshots showing:
 
 These screenshots help demonstrate the application's interface, features and working process.
 
-## 🎓 14. Assessment Details
+## 🎓 15. Assessment Details
 
 **Course:** CRS – Artificial Intelligence
 
