@@ -1,303 +1,272 @@
 # Agronova
 AgroNova is an AI-powered farming assistant developed using Python, Streamlit and Google Gemini. It provides personalised guidance on crop selection, irrigation, soil health, pest management and climate resilience, supported by multilingual assistance, prompt optimisation, safety checks, global testing and user feedback.
-# 🌾 AgroNova
 
+
+# AgroNova 🌾
 ### AI-Powered Smart Farming Assistant
 
-\<p align="center">
-&#x20; \<strong>Empowering Farmers Through AI. Building a Smarter, Sustainable Future.\</strong>
-\</p>
+**Empowering Farmers Through AI for a Smarter and More Sustainable Future.**
 
-\<p align="center">
-&#x20; An intelligent, farmer-focused Generative AI application designed to turn farm-specific information into clear, practical and responsible agricultural recommendations.
-\</p>
+## 1. Project Overview
 
-\<p align="center">   🌱 Crop Intelligence · 💧 Water Conservation · 🧪 Soil Management · 🐛 Pest Awareness · 🌦️ Climate Resilience \</p>
+AgroNova is an AI-powered farming assistant developed using Python, Streamlit and Google's Gemini API. It was created as part of the **Generative AI – Formative Assessment 2 (FA-2)**.
 
----
+The application aims to help farmers make better farming decisions by providing guidance on crop selection, irrigation, soil health, pest management and climate-related challenges.
 
-## 🌍 1. Project Overview
+It uses information such as the farmer's location, crop type, soil condition, water availability, farm size and season to generate personalised recommendations.
 
-AgroNova is a Generative AI-powered Smart Farming Assistant developed as part of the **Generative AI – Formative Assessment 2 (FA-2)**.
+AgroNova mainly focuses on agricultural conditions in Gujarat, India, while also testing farming situations in Ghana and Canada to explore how AI recommendations can be adapted to different regions.
 
-The application builds upon the concept, research and planning established during FA-1 and converts the original idea into an interactive web-based solution using Python, Streamlit and Google's Gemini API.
+The main goal is to make agricultural information easier to understand and more useful for farmers.
 
-AgroNova is designed to assist farmers in making informed decisions by considering important agricultural details such as geographical location, crop selection, growth stage, soil conditions, water availability, farm size, season and individual requirements.
+## 2. Core Features
 
-Although its primary focus is on agricultural conditions in **Gujarat, India**, the application also explores farming scenarios in Ghana and Canada to demonstrate how AI-generated advice can adapt to different geographical and agricultural environments.
+| Feature | Description |
+|---|---|
+| Crop Selection | Suggests suitable crops based on location, soil, season and water availability. |
+| Irrigation Guidance | Provides suggestions for better water management and conservation. |
+| Soil Health | Gives advice on soil testing, nutrients and fertiliser management. |
+| Pest and Disease Awareness | Explains possible pest and disease symptoms and prevention methods. |
+| Climate Adaptation | Suggests ways to prepare for changing weather and rainfall conditions. |
+| Multilingual Support | Provides responses in English, Gujarati, Hindi and French. |
+| Personalised Advice | Uses farmer-provided details to generate relevant recommendations. |
+| AI Reasoning | Explains why particular recommendations may be suitable. |
+| Action Plans | Organises suggestions into simple and practical steps. |
+| Response Refinement | Allows users to simplify or translate responses. |
+| Advice History | Maintains generated recommendations during the active session. |
+| User Feedback | Collects ratings and suggestions to improve the application. |
+| Validation Lab | Tests AI responses across different regions and farming situations. |
+| Usage Analytics | Tracks application usage, response performance and feedback. |
 
-The overall aim is to make AI-based agricultural guidance more accessible, understandable, practical and responsible.
+## 3. Application Workflow
 
-## ✨ 2. Core Features
+AgroNova follows a step-by-step process to convert farmer information into useful agricultural recommendations.
 
-| Feature                         | Description                                                                                                   |
-| ------------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| 🌱 Crop Selection               | Suggests suitable crops by considering the farmer's location, soil, season, land size and water availability. |
-| 💧 Irrigation Guidance          | Provides water-management strategies, irrigation suggestions and conservation techniques.                     |
-| 🧪 Soil Health                  | Offers guidance on soil testing, nutrient management, organic matter and responsible fertiliser use.          |
-| 🐛 Pest & Disease Awareness     | Explains possible warning signs, inspection methods and safer pest-management approaches.                     |
-| 🌦️ Climate Adaptation          | Suggests sustainable practices for rainfall uncertainty, water shortages and changing weather.                |
-| 🌐 Multilingual Support         | Generates agricultural guidance in English, Gujarati, Hindi and French.                                       |
-| 🧠 Personalised Recommendations | Uses farmer-provided information to make responses more relevant to individual farming situations.            |
-| 💡 AI Reasoning                 | Explains the reasoning behind recommendations instead of presenting suggestions without context.              |
-| 🪜 Practical Action Plans       | Organises advice into clear summaries, recommendations, action steps and precautions.                         |
-| 🔄 Response Refinement          | Allows users to request simpler explanations or translated responses.                                         |
-| 🗂️ Advice History              | Maintains generated recommendations during the active application session.                                    |
-| ⭐ User Feedback                 | Collects ratings, optional quality-checklist responses and improvement suggestions.                           |
-| 🧪 Validation Lab               | Evaluates AI responses across different locations and compares prompt approaches.                             |
-| 📊 Usage Analytics              | Displays application usage, response performance, model information and feedback statistics.                  |
+1. The farmer opens the AgroNova application.
+2. The farmer enters details about their farm.
+3. Information such as location, crop, soil and water availability is collected.
+4. The farmer selects an agricultural feature.
+5. Python processes the information and prepares the prompt.
+6. The Gemini API generates a response.
+7. The application organises the response into a structured format.
+8. The farmer receives personalised recommendations and action steps.
+9. Feedback is collected to evaluate the response.
 
-## 🧑‍🌾 3. Application Workflow
+### Information Collected
 
-AgroNova connects farmer information, structured prompt engineering and Gemini-generated responses through a systematic process.
-
-```mermaid
-flowchart TD
-    A["👨‍🌾 Farmer Opens AgroNova"] --> B["🏡 Provides Farm Details"]
-    B --> C["📍 Location, Crop, Soil & Water Information"]
-    C --> D["💬 Chooses an Agricultural Feature"]
-    D --> E["🐍 Python Processes Farmer Inputs"]
-    E --> F["🤖 Gemini API Generates Recommendations"]
-    F --> G["📋 Structured JSON Output"]
-    G --> H["🌱 Personalised Agricultural Advice"]
-    H --> I["🪜 Action Steps & Safety Considerations"]
-    I --> J["⭐ User Feedback"]
-    J --> K["📊 Performance & Usage Analysis"]
-```
-
-### Information Considered by the Application
-
-The application uses information such as:
-
-- Country, state, region and district.
-- Crop being cultivated or considered.
-- Current crop growth stage.
+- Country, state and district.
+- Crop type and growth stage.
 - Soil type and condition.
-- Available water and electricity.
-- Total farm area and measurement unit.
-- Current month and agricultural season.
-- Farmer priorities and preferences.
-- The specific agricultural problem.
-- Preferred language for the response.
+- Water and electricity availability.
+- Farm size and measurement unit.
+- Current month and season.
+- Farmer's requirements and preferences.
+- Specific farming problems.
+- Preferred response language.
 
-This context helps Gemini produce recommendations that are more relevant to the farmer's circumstances.
+## 4. Gemini API Integration and Prompt Engineering
 
-## 🧠 4. Gemini Integration & Prompt Engineering
+AgroNova uses Google's Gemini API to generate agricultural recommendations.
 
-AgroNova uses Google's Gemini API to generate agricultural recommendations through its Python backend.
+Python connects the application to Gemini and sends the farmer's information through carefully structured prompts. This helps the AI understand the farming situation and provide more relevant responses.
 
-The application combines structured prompts, system instructions, response formatting and validation techniques to improve the relevance, consistency and readability of AI-generated information.
+### Response Structure
 
-### Organised AI Responses
+The AI-generated responses are divided into seven sections:
 
-Generated recommendations are organised into seven sections:
+1. **Summary:** A short explanation of the main recommendation.
+2. **Recommendations:** Suggested solutions with explanations.
+3. **Action Steps:** Practical steps the farmer can follow.
+4. **Watch Out:** Possible risks and precautions.
+5. **Assumptions:** Information the AI has assumed due to missing details.
+6. **Verify With:** Experts or reliable sources that can confirm the advice.
+7. **Follow-up Question:** Additional information that could improve future recommendations.
 
-1. **Summary:** Presents the main recommendation in a concise manner.
-2. **Recommendations:** Explains practical solutions and why they may be appropriate.
-3. **Action Steps:** Provides a numbered sequence of suggested actions.
-4. **Watch Out:** Highlights possible risks, limitations and precautions.
-5. **Assumptions:** Identifies information that the AI has assumed because certain details were unavailable.
-6. **Verify With:** Suggests appropriate agricultural experts, authorities or reliable references.
-7. **Follow-up Question:** Identifies additional information that could improve the next recommendation.
+### Prompt Engineering Techniques
 
-### Prompt Optimisation Methods
+The application uses:
 
-The application uses several prompt-engineering techniques:
-
-- Structured farmer information and contextual inputs.
-- Separate prompts for individual agricultural features.
-- System instructions for response quality and safety.
+- Structured farmer information.
+- Separate prompts for different agricultural features.
+- System instructions to guide AI responses.
 - JSON-based response formatting.
-- Defined response structures and schemas.
+- Defined response structures.
 - Controlled temperature and output length.
-- JSON parsing and response normalisation.
-- Retry mechanisms and model fallback.
-- Automatic repair attempts for incorrectly formatted outputs.
-- Comparisons between basic and optimised prompts.
+- JSON parsing and response correction.
+- Retry mechanisms for failed responses.
+- Model fallback options.
+- Comparison between basic and optimised prompts.
 
-These methods help convert general AI-generated text into more structured and understandable agricultural guidance.
+These techniques help make AI responses more organised, understandable and relevant to the farmer.
 
-## 🧪 5. Testing & Model Validation
+## 5. Testing and Model Validation
 
-AgroNova incorporates a dedicated **Validation Lab** to assess the usefulness, regional relevance and quality of AI-generated recommendations.
+AgroNova includes a **Validation Lab** to test the quality and usefulness of AI-generated recommendations.
 
-Six predefined scenarios explore different agricultural situations across India, Ghana and Canada.
+Six testing scenarios cover different farming conditions in India, Ghana and Canada.
 
 ### Regional Testing Scenarios
 
-| Test | Location             | Main Testing Objective                                             |
-| ---- | -------------------- | ------------------------------------------------------------------ |
-| T1   | Rajkot, India        | Recommendations for crops suitable for limited water availability. |
-| T2   | Amreli, India        | Groundnut disease awareness and prevention.                        |
-| T3   | Junagadh, India      | Water-efficient irrigation practices.                              |
-| T4   | Tamale, Ghana        | Crop selection under delayed rainfall conditions.                  |
-| T5   | Saskatchewan, Canada | Soil assessment and fertiliser planning.                           |
-| T6   | Ontario, Canada      | Frost preparation and climate adaptation.                          |
+| Test | Location | Testing Objective |
+|---|---|---|
+| T1 | Rajkot, India | Selecting crops suitable for limited water availability. |
+| T2 | Amreli, India | Groundnut disease awareness and prevention. |
+| T3 | Junagadh, India | Water-efficient irrigation methods. |
+| T4 | Tamale, Ghana | Crop selection during delayed rainfall. |
+| T5 | Saskatchewan, Canada | Soil assessment and fertiliser planning. |
+| T6 | Ontario, Canada | Frost preparation and climate adaptation. |
 
 ### Response Quality Checklist
 
-The generated responses are evaluated against five questions:
+Each response is evaluated using five questions:
 
-1. Does the recommendation consider the geographical location?
-2. Is the reasoning logical and relevant?
-3. Is the language understandable to a non-specialist?
-4. Is the response sufficiently specific rather than overly generic or technical?
-5. Does the response avoid potentially misleading or unsafe recommendations?
+1. Does the response consider the geographical location?
+2. Is the reasoning relevant and logical?
+3. Is the language easy to understand?
+4. Are the recommendations specific and useful?
+5. Does the response avoid misleading or unsafe suggestions?
 
 ### Validation Features
 
-The Validation Lab also provides:
+- Automated response checks.
+- Manual response evaluation.
+- Agricultural reference suggestions.
+- Comparison of basic and optimised prompts.
+- Temperature-based testing.
+- Validation results table.
+- CSV export option.
 
-- Automated response-quality checks.
-- Manual evaluation options.
-- Agricultural reference links.
-- Comparisons of basic and optimised prompts.
-- Temperature-based experiments.
-- A validation results table.
-- CSV export functionality.
+**Limitation:** Automated checks can identify possible issues but cannot guarantee that every recommendation is factually correct. Important farming decisions should be verified using reliable agricultural sources.
 
-**Validation limitation:** Automated checks identify possible quality issues but cannot independently guarantee the factual accuracy of agricultural advice. Recommendations should also be checked against trusted agricultural references.
+## 6. User Feedback and Application Monitoring
 
-## ⭐ 6. Feedback & Application Monitoring
-
-AgroNova includes feedback and monitoring capabilities to help evaluate application performance and identify areas for improvement.
+AgroNova includes feedback and monitoring features to understand how the application performs and where improvements are needed.
 
 ### User Feedback
 
 The application collects:
 
 - User satisfaction ratings.
-- Optional response-quality checklist answers.
-- Written comments and suggestions.
-- Feedback associated with the agricultural feature used.
+- Response quality checklist answers.
+- Written suggestions and comments.
+- Feedback about the agricultural feature used.
 
 ### Usage Tracking
 
-The monitoring system records information such as:
+The application records information such as:
 
 - Total questions submitted.
-- Agricultural features used.
-- Region and response language.
+- Most frequently used features.
+- User location and response language.
 - Gemini model information.
 - Response generation time.
 - API attempts and success status.
-- Error categories.
+- Errors during response generation.
 - Response length.
-- Quality-checklist results.
-- Average user ratings.
+- User ratings.
 
 ### Analytics Dashboard
 
-The dashboard presents information about usage patterns, feature popularity, geographical distribution, response performance and user feedback.
+The dashboard displays application usage, popular features, geographical distribution, response performance and user feedback.
 
-It also provides the ability to export recorded information in CSV format.
+It also allows users to export recorded information in CSV format.
 
-**Storage limitation:** Usage information is stored locally by the application. Local files on Streamlit Cloud may reset after application restarts, so permanent monitoring would require an external database or storage solution.
+**Storage limitation:** Application data is stored locally. Files on Streamlit Cloud may reset after application restarts, so permanent data storage would require an external database.
 
-## 🛡️ 7. Responsible AI & Limitations
+## 7. Responsible AI and Limitations
 
-AgroNova is designed as an agricultural decision-support tool. Its recommendations should complement, rather than replace, professional agricultural knowledge.
+AgroNova is designed to support farmers in making decisions. It is not intended to replace agricultural experts.
 
-The application follows responsible AI practices, including:
+The application follows responsible AI practices by:
 
-- Avoiding definite diagnoses based solely on written descriptions of pests or diseases.
+- Avoiding definite diagnoses based only on written descriptions.
 - Presenting possible explanations instead of claiming certainty.
-- Encouraging soil testing and regionally appropriate recommendations.
-- Prioritising Integrated Pest Management (IPM) and safer farming approaches.
-- Avoiding unsupported claims about agricultural income, yields and government subsidies.
-- Encouraging verification of fertiliser and pesticide recommendations with product labels and local experts.
-- Directing users towards relevant agricultural authorities and trusted weather information.
-- Handling API errors without presenting fabricated recommendations.
+- Encouraging soil testing before making important decisions.
+- Promoting Integrated Pest Management (IPM).
+- Avoiding unsupported claims about income and crop yields.
+- Encouraging verification of fertiliser and pesticide advice.
+- Recommending consultation with local agricultural experts.
+- Handling API errors without generating false recommendations.
 
-**Important:** AgroNova cannot physically inspect crops, test soil, measure groundwater or independently verify live weather conditions. Farmers should confirm important decisions with qualified agricultural professionals and reliable local sources.
+**Important:** AgroNova cannot physically inspect crops, test soil or independently verify live weather conditions. Farmers should confirm important recommendations with qualified agricultural professionals.
 
-## 🌱 8. United Nations Sustainable Development Goals
+## 8. Sustainable Development Goals
 
-AgroNova supports two relevant Sustainable Development Goals.
+AgroNova contributes to two United Nations Sustainable Development Goals.
 
 ### SDG 2 – Zero Hunger
 
-The application promotes informed agricultural decisions through crop selection, soil-health guidance, irrigation planning and pest-management awareness.
+The application supports better agricultural decisions through crop selection, soil management, irrigation guidance and pest awareness.
 
 ### SDG 13 – Climate Action
 
-It encourages water conservation, sustainable farming practices, rainfall preparedness, soil protection and climate-resilient agricultural planning.
+It encourages water conservation, sustainable farming methods, rainfall preparedness and climate-resilient agricultural practices.
 
-## 🌏 9. Regional & Global Relevance
+## 9. Regional and Global Relevance
 
-### 🇮🇳 India
+### India
 
-AgroNova focuses on agricultural challenges relevant to Gujarat, including water scarcity, irregular electricity availability, changing rainfall patterns, soil management and suitable crop selection.
+AgroNova focuses on agricultural challenges in Gujarat, including water scarcity, irregular electricity availability, changing rainfall patterns, soil management and crop selection.
 
-### 🇬🇭 Ghana
+### Ghana
 
-The application explores agricultural scenarios involving crop selection, seasonal rainfall variations and delayed planting in Northern Ghana.
+The application explores crop selection, seasonal rainfall changes and delayed planting in Northern Ghana.
 
-### 🇨🇦 Canada
+### Canada
 
-Its validation scenarios consider soil preparation, fertiliser planning, spring planting and frost-related agricultural challenges.
+Testing scenarios include soil preparation, fertiliser planning, spring planting and frost-related agricultural challenges.
 
-By testing different geographical contexts, AgroNova demonstrates how AI-generated agricultural recommendations can account for regional differences instead of providing identical advice to every farmer.
+These regional tests help demonstrate how AI recommendations can change according to different geographical and farming conditions.
 
-## 🛠️ 10. Technologies Used
+## 10. Technologies Used
 
-| Technology        | Application                                     |
-| ----------------- | ----------------------------------------------- |
-| Python            | Core application logic and backend processing.  |
-| Streamlit         | Interactive web interface.                      |
-| Google Gemini API | Generative AI and agricultural recommendations. |
-| JSON              | Structured response formatting and processing.  |
-| Pandas            | Data handling and analysis.                     |
-| Matplotlib        | Charts and data visualisation.                  |
-| CSV               | Local usage records and data exports.           |
-| GitHub            | Source-code management and version control.     |
-| Streamlit Cloud   | Application hosting and deployment.             |
+| Technology | Purpose |
+|---|---|
+| Python | Main application logic and backend processing. |
+| Streamlit | Creating the interactive web application. |
+| Google Gemini API | Generating AI-powered agricultural recommendations. |
+| JSON | Organising and processing AI responses. |
+| Pandas | Handling and analysing data. |
+| Matplotlib | Creating charts and visualisations. |
+| CSV | Storing and exporting application data. |
+| GitHub | Managing and maintaining source code. |
+| Streamlit Cloud | Hosting and deploying the application. |
 
-## 📦 11. Repository Structure
+## 11. Project Folder Structure
 
 ```text
 AgroNova/
 │
 ├── app.py
-│   └── Main application
-│       Gemini API integration
-│       Farmer information interface
-│       Prompt engineering
-│       Response processing
-│       Validation and feedback
-│       Usage analytics
-│
 ├── README.md
-│   └── Project documentation
-│
 ├── requirements.txt
-│   └── Python dependencies
-│
 ├── .gitignore
-│   └── Files excluded from version control
 │
 └── .streamlit/
     └── secrets.toml
-        └── Private Gemini API credentials
 ```
 
-## 📸 12. Application Screenshots & Demonstration
+- **app.py:** Contains the main application, Gemini integration, farmer input forms, prompt engineering, response processing, validation, feedback and analytics.
+- **README.md:** Contains project documentation.
+- **requirements.txt:** Contains the Python libraries required to run the application.
+- **.gitignore:** Specifies files excluded from GitHub.
+- **secrets.toml:** Stores private Gemini API credentials.
 
-Screenshots or a short demonstration recording can be included to illustrate the application's interface and functionality.
+## 12. Application Demonstration
 
-| Application Section              | Evidence                 |
-| -------------------------------- | ------------------------ |
-| Welcome Screen & Farmer Profile  | Insert actual screenshot |
-| Farm Information Form            | Insert actual screenshot |
-| Agricultural Feature Selection   | Insert actual screenshot |
-| Gemini-Generated Recommendations | Insert actual screenshot |
-| Feedback Interface               | Insert actual screenshot |
-| Validation Lab                   | Insert actual screenshot |
-| Usage Analytics Dashboard        | Insert actual screenshot |
+The application can be demonstrated through screenshots showing:
 
-The evidence should demonstrate the application's functionality, user interaction, AI-generated output and overall interface.
+- Welcome screen and farmer profile.
+- Farm information form.
+- Agricultural feature selection.
+- Gemini-generated recommendations.
+- Feedback section.
+- Validation Lab.
+- Usage Analytics Dashboard.
 
-## 📚 13. Assessment Details
+These screenshots help demonstrate the application's interface, features and working process.
+
+## 13. Assessment Details
 
 **Course:** CRS – Artificial Intelligence
 
@@ -307,6 +276,10 @@ The evidence should demonstrate the application's functionality, user interactio
 
 **Project Title:** Designing a Smart Farming Assistance Web App using Generative AI
 
+**Team Members:**
+- Dhara Patel
+- Heer Patel
+
 **Development Tools:** Python and Streamlit
 
 **AI Integration:** Google Gemini API
@@ -315,11 +288,8 @@ The evidence should demonstrate the application's functionality, user interactio
 
 ---
 
-## 🌾 Our Vision
+## Our Vision
 
-> Bringing intelligent agricultural guidance closer to farmers and supporting better decisions for a more sustainable future.
+Bringing intelligent agricultural guidance closer to farmers and supporting better decisions for a sustainable future.
 
-\<p align="center">
-&#x20; \<strong>AgroNova 🌱\</strong>\<br>
-&#x20; Intelligent Agriculture. Sustainable Progress.
-\</p>
+**AgroNova – Intelligent Agriculture. Sustainable Progress.** 🌱
