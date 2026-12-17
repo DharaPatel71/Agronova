@@ -31,7 +31,7 @@ The main goal is to make agricultural information easier to understand and more 
 
 **Try AgroNova:** Access the live application using the link below.
 
-🔗 **Live Streamlit App:** [PASTE YOUR STREAMLIT LINK HERE](YOUR_STREAMLIT_LINK)
+🔗 **Live Streamlit App:** [[PASTE YOUR STREAMLIT LINK HERE]](https://agronovaapppy-x9z8pmilcuaslcm4eirgxf.streamlit.app/)
 
 Explore AgroNova's AI-powered farming assistance and personalised agricultural recommendations.
 
