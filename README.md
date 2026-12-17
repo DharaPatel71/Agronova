@@ -39,7 +39,7 @@ Explore AgroNova's AI-powered farming assistance and personalised agricultural r
 
 Watch the screen recording to explore AgroNova's features, interface and working process.
 
-📹 **Canva Screen Recording:** [Watch the Project Demonstration]([PASTE_YOUR_CANVA_LINK_HERE](https://canva.link/h7bm0vjdp3npgbx))
+📹 **Canva Screen Recording:** [Watch the Project Demonstration]((https://canva.link/h7bm0vjdp3npgbx))
 
 The recording demonstrates the application's workflow, Gemini integration and key features.
 
